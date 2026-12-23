@@ -14,10 +14,10 @@ Match bowling only. Training, nets, sudden jumps and rest days between matches a
 
 ## See it
 
-![The Fit For Fast dashboard](images/dashboard.png)
+[![The Fit For Fast dashboard](images/dashboard.png)](https://pranav592000.github.io/fit-for-fast/)
 
-- **Dashboard:** filters, rankings, a bowler lookup and a match planner (`dashboard/`)
-- **Animated showcase:** the idea in one page (`showcase/`)
+- **[Live dashboard](https://pranav592000.github.io/fit-for-fast/):** filters, rankings, a bowler lookup and a match planner (`dashboard/`)
+- **[Animated showcase](https://pranav592000.github.io/fit-for-fast/showcase/):** the idea in one page (`showcase/`)
 - **Reports:** [project summary](docs/project-summary.pdf) and [coach report](docs/coach-report.pdf)
 
 ## What is here
