@@ -1,0 +1,7 @@
+item,sql_result,expected
+Bowler-years,1748,1748
+Share at 234+ balls (%),74.9,74.9
+Peaks that differ from Python,0,0
+"Test first innings, median overs",19.0,19.0
+"Test second innings, median overs",13.0,13.0
+Test bowlers with their own range,114,114

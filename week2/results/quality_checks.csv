@@ -1,0 +1,10 @@
+check_name,rule,problems
+Duplicate bowlers,must be 0,0
+Duplicate bowler-days,must be 0,0
+Duplicate bowler-innings,must be 0,0
+Duplicate spells,must be 0,0
+Bowling days with no matching bowler,must be 0,0
+Days outside their match dates,must be 0,0
+Matches where innings balls do not add up,must be 0,0
+Bowlers with no birth date,info,23
+Names shared by two or more bowlers,info,0

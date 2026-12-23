@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fit For Fast</title>
+<meta name="claude:search" content="Animated showcase of a cricket data project about how much fast bowlers bowl. A drawn bowler runs in and bowls, balls stack up over a week, and three add-ons are shown: a pre-match planner, a spell guide and a recovery guide. Cherry red, white and pitch straw. Also a sports workload explainer or portfolio project page.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1012);--ink:light-dark(#1c1214,#f8efec);--mut:light-dark(#66565a,#c4afaf);--line:light-dark(#e8dedd,#402c30);--dot:light-dark(#b3142b,#e0485a);--over:light-dark(#4d0812,#ffc9cc);--off:light-dark(#f0e7e5,#33211f);--off2:light-dark(#dccbc8,#5b4244);--straw:light-dark(#f3dfb8,#3b2a17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+section,header>div,footer{padding:clamp(40px,6vw,80px) max(5vw,16px)}section>*,header>div>*,footer>*{max-width:1160px;margin-inline:auto}
+h1,h2,h3{font-weight:800;font-stretch:125%;line-height:1.08;margin:0 0 14px;text-wrap:balance}h1{font-size:clamp(44px,9vw,84px);letter-spacing:-.02em;margin-bottom:18px}h2{font-size:clamp(27px,4vw,42px)}h3{font-size:clamp(21px,2.6vw,27px)}
+p{margin:0 0 14px;max-width:62ch}section>p{margin-inline:auto;max-width:1160px}section>p>span{display:block;max-width:62ch}small{font-size:14px;color:var(--mut);display:block;max-width:68ch}a{color:inherit}svg{display:block;width:100%}svg text{fill:currentColor;font:600 14px Archivo,sans-serif}
+.red{background:#8e1022;color:#fff}.red small{color:#f6d3d5}.straw{background:var(--straw)}
+header>div{padding-bottom:0}header>div>p{max-width:1160px}header p span{display:block;max-width:34em}header p{font-size:clamp(18px,2.2vw,22px)}h1 img{display:block;width:min(100%,clamp(290px,42vw,500px));height:auto;margin-left:-4px}#hero{height:clamp(300px,44vw,500px)}#hero text{fill:#fff}
+.bar{background:#d3ac70;color:#1c1214;padding:0 max(5vw,16px) 18px}.bar>div{max-width:1160px;margin:auto;display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 15px Archivo,sans-serif;min-height:44px;padding:0 14px;border-radius:6px;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer}button[aria-pressed=true]{background:#8e1022;border-color:#8e1022;color:#fff}button:focus-visible,a:focus-visible{outline:3px solid #d11f36;outline-offset:2px}
+#steps{display:flex;flex:1 1 320px;gap:6px}#steps button{flex:1;padding:0 2px;font-size:clamp(13px,3.5vw,15px)}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}.two+.two{margin-top:clamp(48px,7vw,96px)}
+.count{font:800 clamp(56px,9vw,96px)/1 Archivo,sans-serif;font-stretch:125%;font-variant-numeric:tabular-nums}
+.row{display:grid;grid-template-columns:5.6em minmax(0,1fr) 3em;gap:10px;align-items:center;padding:7px 0}.row i{display:block;height:14px;border-radius:3px;background:var(--dot);transform-origin:left}.row b{text-align:end;font-variant-numeric:tabular-nums}
+.ages .row{grid-template-columns:6em minmax(0,1fr) 3.2em;padding:9px 0;font-size:17px}.ages .row i{height:34px;background:#fff}.ages .row:first-child i{background:#e3c28c}.ages .row b{font-size:24px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.pick span{flex:1 0 100%;font-weight:600}
+#range{position:relative;height:104px;margin:22px 0 4px}#range .t{position:absolute;left:0;right:0;top:50px;height:22px;border-radius:4px;background:var(--off)}#fill{position:absolute;top:50px;height:22px;border-radius:4px;background:var(--dot);transition:left .6s,width .6s}#mid{position:absolute;top:0;width:0;transition:left .6s}#mid b{position:absolute;transform:translateX(-50%);white-space:nowrap;font-size:19px}#mid svg{position:absolute;width:38px;left:-19px;top:42px}#range em{position:absolute;top:80px;font-style:normal;font-size:13px;color:var(--mut);transform:translateX(-50%)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;margin-top:12px;line-height:1.3}.three b{display:block;font-size:clamp(16px,2.4vw,20px)}
+.lab{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600}
+ol{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px}ol li{border-top:10px solid #8e1022;padding-top:10px;line-height:1.35;font-size:15px}ol b{display:block}
+.lim{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:22px}.lim h3{font-size:19px;margin-bottom:6px}
+footer p{font-size:14px;max-width:none}
+@media(max-width:760px){.two,.lim{grid-template-columns:minmax(0,1fr)}.lim{gap:16px}ol{grid-template-columns:minmax(0,1fr);gap:0}ol li{border-top:0;border-left:10px solid #8e1022;padding:9px 0 9px 14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="red"><div><h1><img src="logo.svg" alt="Fit For Fast" width="2196" height="1000"></h1><p><span>Real match data shows how much fast bowlers bowl. Fit For Fast turns it into simple guidance for coaches, physios and bowlers.</span></p></div>
+<svg id="hero" role="img" aria-label="A fast bowler runs in, gathers, lands on the front foot, releases the ball and follows through"></svg>
+<div class="bar"><div><div id="steps" role="group" aria-label="Stop at one moment"></div><button id="play" style="flex:1 0 80px">Pause</button></div></div></header>
+
+<section class="two"><div><h2>Every ball is a hard landing</h2><p>In 20 elite male fast bowlers, the front foot met the ground with a force that averaged <b>6.7 times body weight</b> at its peak.</p><small>That is the force under the foot, not the load on the spine. Source: <a href="https://dspace.lboro.ac.uk/2134/20533">Worthington, King and Ranson, 2013</a>.</small></div>
+<div><h3>So Fit For Fast counts every ball</h3><p>It uses ball-by-ball records of men’s matches and adds up what each bowler bowled in any 7 days. The lead question is whether young fast bowlers are protected from the heaviest weeks.</p></div></section>
+
+<section style="padding-top:0"><div class="two"><div><svg id="dots" role="img" aria-label="327 balls stacked in rows, passing the 234 line"></svg><div class="lab" style="margin-top:8px"><span>Each dot is one ball</span><span>Line: 234 balls in 7 days</span></div></div>
+<div><h2>One Test can fill a whole week</h2><div class="count" id="n">327</div><p>of the 327 balls Jasprit Bumrah bowled in the Melbourne Test, December 2024.</p><div id="days"></div>
+<small style="margin-top:10px">Match files don’t say which day a ball was bowled, so the daily split is an estimate. The line comes from an <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6540320">English county study</a>: bowlers with 234 to 293 balls in their busiest week had higher odds of a lower-back stress fracture than those at 197 or fewer. How much higher is uncertain, and 234 is not a safe limit.</small></div></div></section>
+
+<section class="red"><h2>Young bowlers have heavy weeks too</h2><p><span>Share of years in which a regular fast bowler had at least one week of 234 balls or more, by age.</span></p><div class="ages" id="ages"></div>
+<small style="margin-top:14px;max-width:1160px">Across all ages it is 75%, from 1,748 bowler-years and 422 bowlers. A bowler-year is one bowler in one calendar year, and regular means at least five Test or first-class matches that year. Older bowlers may simply play more matches. In a fairer comparison, under-23s had 6 percentage points fewer heavy years, but the range runs from 14 fewer to 1 more, so there may be no real gap.</small></section>
+
+<section><h2>Three add-ons turn the numbers into guidance</h2><p style="margin-bottom:44px"><span>All three are built into the <a href="https://claude.ai/artifact/RiEELbTrmjCMU65A1jYuvg">Fit For Fast dashboard</a>. No coach or physio has reviewed the practice, spell and rest ranges yet, so bowlers should not rely on them. They are for adult men.</span></p>
+<div class="two"><div><div class="pick" id="inn" role="group" aria-label="Bowling innings"></div><div class="pick" id="bat" role="group" aria-label="Overs the opposition bats"><span>Overs the opposition bats</span></div><div id="range"><div class="t"></div><div id="fill"></div><div id="mid"><b></b><svg viewBox="-10 -10 20 20" aria-hidden="true"></svg></div></div></div>
+<div><h3>Pre-match planner</h3><p>How many overs should a bowler prepare for? Pick an innings to see the usual range.</p><p id="say" aria-live="polite" style="font-weight:600"></p><p>The dashboard version also asks for age and current weekly overs, then suggests a gradual practice build-up. That practice rule is a draft.</p><small>All fast bowlers in men’s Tests. The bar covers 8 in 10 innings, and the ball marks the middle one.</small></div></div>
+<div class="two"><div><svg id="sp" height="240" role="img" aria-label="Share of spells by length in men's Tests. Spells of 3 to 6 overs make up 68 percent."></svg><div class="lab" style="justify-content:center;margin-top:4px">Overs in one spell</div></div>
+<div><h3>Spell guide</h3><p><b>Plan for 3 to 6 overs, and check on the bowler from the 7th.</b> In men’s Tests, 68% of fast-bowling spells fall in that range.</p><p>From the 7th over, bowlers concede slightly more runs than in their own 4th. Wickets don’t clearly change.</p><small>Bar height is the share of 36,354 spells. No study we found sets a safe spell length for adults.</small></div></div>
+<div class="two"><div><svg id="rec" height="230" role="img" aria-label="A bowler bowls a spell, rests with a drink while a clock runs, then bowls again"></svg><div class="three"><div><b>3 to 6 overs</b>first spell</div><div><b>45 to 60 minutes</b>gap</div><div><b>3 to 5 overs</b>next spell</div></div></div>
+<div><h3>Recovery guide</h3><p><b>Allow about 45 to 60 minutes, then plan a shorter spell.</b> Fielding somewhere with little running is a sensible default. A bowler in pain or ill should go off.</p><p>Ready to bowl again is not the same as recovered. In a small study of <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11753691">11 club bowlers</a>, leg fatigue was still there a day after 10 overs.</p><small>The usual gap in men’s Tests is about 50 minutes, estimated from overs because the files have no clock times.</small></div></div></section>
+
+<section class="straw"><h2>Fit For Fast is built. Expert review comes next</h2><p><span>There is now an <a href="https://claude.ai/artifact/RiEELbTrmjCMU65A1jYuvg">interactive dashboard</a>, a two-page report for coaches, an Excel workbook, and a code folder ready for GitHub. The next step is asking a coach or physio to review the ranges.</span></p><ol id="wk"></ol></section>
+
+<section><h2>What Fit For Fast does not claim</h2><div class="lim"><div><h3>Match bowling only</h3>Nets, training and warm-ups are not counted, so true workloads are higher.</div><div><h3>No injury prediction</h3>The data has no injury records. It shows how much was bowled, not who will get hurt.</div><div><h3>Not safety limits</h3>The ranges describe normal use. They do not show how much bowling is safe.</div><div><h3>Not for everyone</h3>The ranges are not for women or under-19s, and the data has no Ranji Trophy matches.</div></div></section>
+<footer class="red" style="padding-block:28px"><p>Fit For Fast is a project by Pranav. Match data: <a href="https://cricsheet.org">Cricsheet</a>, Open Data Commons Attribution License, up to 21 December 2026. Birth dates and bowling styles: <a href="https://github.com/robjhyndman/cricketdata">cricketdata</a>. The bowler is an original drawing of no real player. Not medical advice.</p></footer>
+<script src="fig.js"></script><script src="scenes.js"></script><script>{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let playing=!still,hold=still?2.04:null,clock=1.3,last=0;
+// Real time to action time: the landing and release play in slow motion.
+const START=-1.36,A=1.9-START,B=.62/.18,C=(3.36-2.52)/.8,LOOP=A+B+C+1.1;
+const action=s=>{s%=LOOP;return s<A?START+s:s<A+B?1.9+(s-A)*.18:Math.min(3.36,2.52+(s-A-B)*.8)};
+const seen=new Set(),io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?seen.add(e.target.id):seen.delete(e.target.id)));
+const size=(id,H)=>{const e=$(id),w=e.clientWidth,h=H||e.clientHeight;return[e,w,h]};
+let dayRows,cur=-1;
+const draw={
+ hero(){const[e,w,h]=size('hero'),W=w*290/h,t=hold??action(clock);e.setAttribute('viewBox',`0 0 ${W} 290`);e.innerHTML=hero(W,290,t);
+  const s=clock%LOOP;e.style.opacity=1;let k=0;STEPS.forEach((q,i)=>{if(t>=[-9,1.25,1.94,2.16,2.36][i])k=i});if(k!=cur){cur=k;[...$('steps').children].forEach((b,i)=>b.setAttribute('aria-pressed',i==k))}},
+ dots(){const e=$('dots'),w=e.clientWidth,s=((clock+8)%11)/6,n=still||s>=1?TOTAL:Math.round(TOTAL*s),d=dots(w,n);e.setAttribute('viewBox',`0 0 ${w} ${d.H}`);e.style.height=d.H+'px';e.innerHTML=d.s;$('n').textContent=n;let a=0;DAYS.forEach((q,i)=>{const v=Math.max(0,Math.min(q[1],n-a));a+=q[1];dayRows[i].style.transform=`scaleX(${v/q[1]})`})},
+ sp(){const[e,w]=size('sp'),o=still?3.6:Math.min(10,(clock%8)*1.6);e.setAttribute('viewBox',`0 0 ${w} 240`);e.innerHTML=spells(w,240,o)},
+ rec(){const[e,w]=size('rec');e.setAttribute('viewBox',`0 0 ${w} 230`);e.innerHTML=recover(w,230,still?.55:(clock%10.5)/10.5)}};
+$('steps').innerHTML=STEPS.map((s,i)=>`<button id="s${i}">${s[0]}</button>`).join('');
+$('days').innerHTML=DAYS.map(d=>`<div class="row"><span>${d[0]}</span><span><i style="width:${d[1]/1.35}%"></i></span><b>${d[1]}</b></div>`).join('');dayRows=[...$('days').querySelectorAll('i')];
+$('ages').innerHTML=AGES.map(a=>`<div class="row"><span>${a[0]}</span><span><i style="width:${a[1]}%"></i></span><b>${a[1]}%</b></div>`).join('');
+$('wk').innerHTML=WEEKS.map((w,i)=>`<li><b>Step ${i+1}</b>${w}</li>`).join('');
+$('mid').querySelector('svg').innerHTML=ballAt(0,0,9.5);
+const label=()=>$('play').textContent=playing&&hold==null?'Pause':'Play';
+$('steps').onclick=e=>{const i=[...$('steps').children].indexOf(e.target);if(i<0)return;hold=STEPS[i][1];label();draw.hero()};
+$('play').onclick=()=>{if(hold!=null){hold=null;playing=true}else playing=!playing;label()};
+let inn=1,bat=1;const plan=()=>{const[a,m,z]=PLAN[inn][bat],p=v=>v/40*100;$('fill').style.left=p(a)+'%';$('fill').style.width=p(z-a)+'%';$('mid').style.left=p(m)+'%';$('mid').querySelector('b').textContent=m+' overs';$('say').textContent=`Usual range: ${a} to ${z} overs, with a middle value of ${m}.`;
+ for(const[g,v]of[['inn',inn-1],['bat',bat]])$(g).querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i==v))};
+$('inn').innerHTML=['First bowling innings','Second'].map((t,i)=>`<button id="inn${i+1}">${t}</button>`).join('');$('bat').insertAdjacentHTML('beforeend',BATS.map((t,i)=>`<button id="bat${i}">${t}</button>`).join(''));
+$('range').insertAdjacentHTML('beforeend',[0,10,20,30,40].map(v=>`<em style="left:${v/40*100}%;${v==0?'transform:none':v==40?'transform:translateX(-100%)':''}">${v}</em>`).join(''));
+$('inn').onclick=e=>{if(e.target.id){const m=/^inn(\d)$/.exec(e.target.id);if(m){inn=+m[1];plan()}}};$('bat').onclick=e=>{const m=/^bat(\d)$/.exec(e.target.id);if(m){bat=+m[1];plan()}};
+plan();label();const all=()=>Object.values(draw).forEach(f=>f());all();
+const ro=new ResizeObserver(all);ro.observe(document.body);for(const k in draw)io.observe($(k));
+const tick=n=>{const dt=Math.min(.05,(n-last)/1e3);last=n;if(playing){clock+=dt;for(const k of seen)if(k!='hero'||hold==null)draw[k]()}requestAnimationFrame(tick)};requestAnimationFrame(tick);
+}</script></body></html>

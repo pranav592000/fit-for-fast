@@ -1,0 +1,5 @@
+match_type,bowling_innings,innings,lowest,typical_low,median,typical_high,highest
+Test,1,5357,0.3,9.0,19.0,30.0,45.0
+Test,2,4361,0.0,4.0,13.0,23.0,51.0
+MDM,1,13776,0.2,8.0,17.0,26.0,42.0
+MDM,2,10056,0.2,4.0,12.0,21.7,40.0

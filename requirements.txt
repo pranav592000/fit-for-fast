@@ -1,0 +1,10 @@
+duckdb
+ipykernel
+matplotlib
+nbclient
+nbformat
+numpy
+pandas
+pyreadr
+openpyxl
+pillow

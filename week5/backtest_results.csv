@@ -1,0 +1,11 @@
+range used,match_type,innings tested,% inside range,"average width, overs",score (lower is better)
+All bowlers,MDM,4040,85.5,18.6,22.7
+All bowlers,Test,720,86.5,20.1,24.2
+"All bowlers, by innings length",MDM,4040,83.6,14.3,18.9
+"All bowlers, by innings length",Test,720,85.4,14.5,19.1
+Own range (bowlers with 10+ innings),MDM,2901,77.9,15.5,21.8
+Own range (bowlers with 10+ innings),Test,431,70.5,15.5,26.4
+"All bowlers, same innings as own range",MDM,2901,87.3,18.6,22.2
+"All bowlers, same innings as own range",Test,431,85.4,20.1,24.3
+"By innings length, same innings as own range",MDM,2901,86.3,14.3,18.1
+"By innings length, same innings as own range",Test,431,85.8,14.5,18.9
