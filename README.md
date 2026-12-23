@@ -18,6 +18,7 @@ Match bowling only. Training, nets, sudden jumps and rest days between matches a
 
 - **[Live dashboard](https://pranav592000.github.io/fit-for-fast/):** filters, rankings, a bowler lookup and a match planner (`dashboard/`)
 - **[Animated showcase](https://pranav592000.github.io/fit-for-fast/showcase/):** the idea in one page (`showcase/`)
+- **[Power BI version](https://github.com/pranav592000/power-bi-fff):** the same results as a Power BI report
 - **Reports:** [project summary](docs/project-summary.pdf) and [coach report](docs/coach-report.pdf)
 
 ## What is here
