@@ -8,10 +8,12 @@ rd = lambda n, **k: pd.read_csv(D / f"{n}.csv", dtype=ID, **k)
 peaks, who = rd("bowler_year_peaks"), rd("bowlers").set_index("bowler_id")
 days = rd("bowler_days", parse_dates=["date"]); days = days[days.bowler_id.isin(peaks.bowler_id)]
 g = days.groupby(["bowler_id", "date"]).balls.sum().reset_index()
+# Full names from cricketdata's player_meta, so the search finds "Jasprit Bumrah" as well as "JJ Bumrah"
+full = pd.read_csv(H / "full_names.csv", dtype=str).set_index("bowler_id").full_name
 g["n"] = (g.date - pd.Timestamp("2001-01-01")).dt.days
 rows = []
 for b, x in g.groupby("bowler_id"):
-    rows.append({"id": b, "name": who.name[b], "country": who.country[b] if isinstance(who.country[b], str) else "", "days": x[["n", "balls"]].values.tolist()})
+    rows.append({"id": b, "name": who.name[b], "full": full.get(b, ""), "country": who.country[b] if isinstance(who.country[b], str) else "", "days": x[["n", "balls"]].values.tolist()})
 rows.sort(key=lambda r: r["name"])
 (H / "bowlers.json").write_text("[\n" + ",\n".join(json.dumps(r, separators=(",", ":"), ensure_ascii=False) for r in rows) + "\n]")
 
